@@ -3,3 +3,6 @@ Content Cooler is an media repository for storing and viewing / consuming all yo
 
 Log in or register a new account
 ![](http://45.55.19.205:3000/ContentCoolerPics/Login.png)
+
+Upload or delete content from your content library
+![](http://45.55.19.205:3000/ContentCoolerPics/Library.png)
