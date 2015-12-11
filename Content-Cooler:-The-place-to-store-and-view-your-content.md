@@ -49,7 +49,7 @@ The future of Content Cooler is bright. Here are some of the features we here at
 
 1. We have a goal to support every content file type known to man. Any kind of content, well-known or not, should work perfectly in Content Cooler.
 
-2. Implement a media-wide search to find content. Sometimes your media lists can grow quite large, which makes finding a particular piece of content difficult. This search would alleviate that pain.
+2. Implement a system-wide search to find content. Sometimes your media lists can grow quite large, which makes finding a particular piece of content difficult. This search would alleviate that pain.
 
 3. Implement a visualization for audio content. While you're listening to your favorite audio, the least we could do is supply you with something to watch.
 
