@@ -23,11 +23,11 @@ type: The type of the content file (i. e. 'video/mp4').
 
 Here is the item Mongoose schema:
 `var itemSchema = new Schema({`
-    `user: {type: ObjectId, ref: 'users'},`
-    `video: String,`
-    `title: String,`
-    `type: String,`
-    `created: {type: Date, default: Date.now},`
+  `user: {type: ObjectId, ref: 'users'},`
+  `video: String,`
+  `title: String,`
+  `type: String,`
+  `created: {type: Date, default: Date.now},`
 `});`
 
 The user schema consists of the following properties, with their respective meaning:
