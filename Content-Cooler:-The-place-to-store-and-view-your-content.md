@@ -16,13 +16,9 @@ At any time, you can logout, go back to your content library, or play media in t
 The Content Cooler database consists primarily of two entities: items and users. Items represent content entities, while users represent those people who use Content Cooler.
 
 The item schema consists of the following properties, with their respective meaning:
-
 user: The content type's user. The person who 'owns' the content.
-
 video: The server's local path the where the content is stored.
-
 title: The name of the content file that was uploaded.
-
 type: The type of the content file (i. e. 'video/mp4').
 
 Here is the item Mongoose schema:
