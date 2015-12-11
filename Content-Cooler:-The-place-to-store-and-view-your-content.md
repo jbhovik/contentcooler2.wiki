@@ -22,13 +22,13 @@ title: The name of the content file that was uploaded.
 type: The type of the content file (i. e. 'video/mp4').
 
 Here is the item Mongoose schema:
-var itemSchema = new Schema({
-    user: {type: ObjectId, ref: 'users'},
-    video: String,
-    title: String,
-    type: String,
-    created: {type: Date, default: Date.now},
-});
+`var itemSchema = new Schema({`
+    `user: {type: ObjectId, ref: 'users'},`
+    `video: String,`
+    `title: String,`
+    `type: String,`
+    `created: {type: Date, default: Date.now},`
+`});`
 
 The user schema consists of the following properties, with their respective meaning:
 name: The person's full name.
@@ -37,9 +37,9 @@ currMovie: The server's local path to the user's currently selected content for 
 password_hash: The user's password hash.
 
 Here is the user Mongoose schema:
-var userSchema = new Schema({
-    name: String,
-    username: {type: String, index: true, unique: true},
-    currMovie: String,
-    password_hash: String,
-});
+`var userSchema = new Schema({`
+    `name: String,`
+    `username: {type: String, index: true, unique: true},`
+    `currMovie: String,`
+    `password_hash: String,`
+`});`
