@@ -43,3 +43,14 @@ Here is the user Mongoose schema:<br>
     `currMovie: String,`<br>
     `password_hash: String,`<br>
 `});`
+
+### Future Work:
+The future of Content Cooler is bright. Here are some of the features we here at ContentMasters, inc. would like to implement.
+
+1. We have a goal to support every content file type known to man. Any kind of content, well-known or not, should work perfectly in Content Cooler.
+
+2. Implement a media-wide search to find content. Sometimes your media lists can grow quite large, which makes finding a particular piece of content difficult. This search would alleviate that pain.
+
+3. Implement a visualization for audio content. While you're listening to your favorite audio, the least we could do is supply you with something to watch.
+
+4. Implement a 'favorites' and other types of playlists. To further organize your content, you would be able to create and maintain playlists containing all kinds of content types.
