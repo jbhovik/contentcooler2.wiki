@@ -4,5 +4,8 @@ Content Cooler is an media repository for storing and viewing / consuming all yo
 Log in or register a new account
 ![](http://45.55.19.205:3000/ContentCoolerPics/Login.png)
 
-Upload or delete content from your content library
+Upload content by clicking 'Upload some content,' delete content by clicking on the red 'X'(available on mouse hover), consume content by double-clicking on an item in the list
 ![](http://45.55.19.205:3000/ContentCoolerPics/Library.png)
+
+Watch movies or listen to music within the Content Player. Enjoy modern media controls such as play, pause, and stop. You can also adjust the volume of your content and watch movies in full-screen mode.
+![](http://45.55.19.205:3000/ContentCoolerPics/Player.png)
