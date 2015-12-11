@@ -12,3 +12,34 @@ Watch movies or listen to music within the Content Player. Enjoy modern media co
 
 At any time, you can logout, go back to your content library, or play media in the Content Player.
 
+### Database Schema:
+The Content Cooler database consists primarily of two entities: items and users. Items represent content entities, while users represent those people who use Content Cooler.
+
+The item schema consists of the following properties, with their respective meaning:
+user: The content type's user. The person who 'owns' the content.
+video: The server's local path the where the content is stored.
+title: The name of the content file that was uploaded.
+type: The type of the content file (i. e. 'video/mp4').
+
+Here is the item Mongoose schema:
+var itemSchema = new Schema({
+    user: {type: ObjectId, ref: 'users'},
+    video: String,
+    title: String,
+    type: String,
+    created: {type: Date, default: Date.now},
+});
+
+The user schema consists of the following properties, with their respective meaning:
+name: The person's full name.
+username: The person's login name for Content Cooler
+currMovie: The server's local path to the user's currently selected content for Content Player.
+password_hash: The user's password hash.
+
+Here is the user Mongoose schema:
+var userSchema = new Schema({
+    name: String,
+    username: {type: String, index: true, unique: true},
+    currMovie: String,
+    password_hash: String,
+});
