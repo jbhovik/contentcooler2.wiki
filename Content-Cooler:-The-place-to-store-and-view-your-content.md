@@ -57,4 +57,6 @@ The future of Content Cooler is bright. Here are some of the features we here at
 
 5. Responsive movie and image delivery. The Content Player doesn't responsively resize to match the user's screen size. With responsive resizing, the content would be more readily consumable.
 
-6. Enhance the look and feel of Content Cooler. Content Cooler is fabulous as it stands currently, but applications can always use a fresh coat of paint. 
+6. Enhance the look and feel of Content Cooler. Content Cooler is fabulous as it stands currently, but applications can always use a fresh coat of paint.
+
+7. Utilize meta scrapers to download cover art and other information about content, for displaying to the user.
