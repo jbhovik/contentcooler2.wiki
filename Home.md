@@ -69,10 +69,8 @@ The future of Content Cooler is bright. Here are some of the features we here at
 
 3. Implement a visualization for audio content. While you're listening to your favorite audio, the least we could do is supply you with something to watch.
 
-4. Implement a options to create albums or different types of playlists. To further organize your content, you would be able to create and maintain playlists containing all kinds of content types.
+4. Responsive movie and image delivery. The Content Player doesn't responsively re-size to match the user's screen size. With responsive re-sizing, the content would be more readily consumable.
 
-5. Responsive movie and image delivery. The Content Player doesn't responsively resize to match the user's screen size. With responsive resizing, the content would be more readily consumable.
+5. Enhance the look and feel of Content Cooler. Content Cooler is fabulous as it stands currently, but applications can always use a fresh coat of paint.
 
-6. Enhance the look and feel of Content Cooler. Content Cooler is fabulous as it stands currently, but applications can always use a fresh coat of paint.
-
-7. Utilize meta scrapers to download cover art and other information about content, for displaying to the user.
+6. Utilize meta scrapers to download cover art and other information about content, for displaying to the user.
