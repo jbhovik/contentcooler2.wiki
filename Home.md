@@ -1,13 +1,13 @@
 # Welcome to Content Cooler!
 
 ### Description:
-Content Cooler is an media repository for storing and viewing/playing all your content. Watch movies, listen to music, and enjoy other types of media all instantly available via the World Wide Web. You can upload content, and it will immediately be added the Content Library list. Double-click on a content item in the list, and you will be brought to a content player where you can view or listen to your content. Have a hankering for some content? Open the Content Cooler and enjoy! 
+Content Cooler is an media repository for storing and viewing/playing all your content. Watch movies, listen to music, view pictures, and enjoy other types of media all instantly available via the World Wide Web. You can upload content, and it will immediately be added the Content Library list. Click on a content item in the list, and you will be brought to a content player where you can view or listen to your content. Have a hankering for some content? Open the Content Cooler and enjoy! 
 
 ![](http://45.55.19.205:3000/ContentCoolerPics/Login.png)
 Log in or register a new account
 
 ![](http://45.55.19.205:3000/ContentCoolerPics/LibraryAll.png)
-Upload content by clicking 'Upload some content,' delete content by clicking on the red 'X' (available on mouse hover), and click on the silhouetted check-mark to add content to your Favorites list. Consume content by double-clicking on an item in the list. Click on 'My Favorites' and other playlist buttons to list content belonging to their respective lists.
+Upload content by clicking 'Upload some content,' delete content by clicking on the red 'X' (available on mouse hover), and click on the silhouetted check-mark to add content to your Favorites list. Consume content by clicking on an item in the list. Click on 'My Favorites' and other playlist buttons to list content belonging to their respective lists.
 
 ![](http://45.55.19.205:3000/ContentCoolerPics/LibraryPictures.png)
 Click on any of the content-filtering buttons to view their respective lists.
