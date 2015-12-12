@@ -35,6 +35,7 @@ video: The server's local path the where the content is stored.<br>
 title: The name of the content file that was uploaded.<br>
 type: The type of the content file (i. e. 'video/mp4').<br>
 isfavorite: A boolean that determines if the content file is a favorite or not.<br>
+created: When the item was created.<br>
 
 Here is the item Mongoose schema:<br>
 `var itemSchema = new Schema({`<br>
