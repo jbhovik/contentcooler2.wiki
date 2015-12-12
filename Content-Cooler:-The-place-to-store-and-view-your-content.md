@@ -5,7 +5,7 @@ Content Cooler is an media repository for storing and viewing / consuming all yo
 Log in or register a new account
 
 ![](http://45.55.19.205:3000/ContentCoolerPics/Library.png)
-Upload content by clicking 'Upload some content,' delete content by clicking on the red 'X'(available on mouse hover), consume content by double-clicking on an item in the list
+Upload content by clicking 'Upload some content,' delete content by clicking on the red 'X'(available on mouse hover), consume content by double-clicking on an item in the list, select favorite content by clicking on the check-mark to the left of the item in the list
 
 ![](http://45.55.19.205:3000/ContentCoolerPics/Player.png)
 Watch movies or listen to music within the Content Player. Enjoy modern media controls such as play, pause, and stop. You can also adjust the volume of your content and watch movies in full-screen mode.
@@ -20,15 +20,17 @@ user: The content type's user. The person who 'owns' the content.<br>
 video: The server's local path the where the content is stored.<br>
 title: The name of the content file that was uploaded.<br>
 type: The type of the content file (i. e. 'video/mp4').<br>
+isfavorite: A boolean that determines if the content file is a favorite or not.<br>
 
 Here is the item Mongoose schema:<br>
-`var itemSchema = new Schema({`<br>
-  `user: {type: ObjectId, ref: 'users'},`<br>
-  `video: String,`<br>
-  `title: String,`<br>
-  `type: String,`<br>
-  `created: {type: Date, default: Date.now},`<br>
-`});`
+`var itemSchema = new Schema({
+    user: {type: ObjectId, ref: 'users'},
+    video: String,
+    title: String,
+    type: String,
+    isfavorite: Boolean,
+    created: {type: Date, default: Date.now},
+});`
 
 The user schema consists of the following properties, with their respective meaning:<br>
 name: The person's full name.<br>
@@ -53,7 +55,7 @@ The future of Content Cooler is bright. Here are some of the features we here at
 
 3. Implement a visualization for audio content. While you're listening to your favorite audio, the least we could do is supply you with something to watch.
 
-4. Implement a 'favorites' and other types of playlists. To further organize your content, you would be able to create and maintain playlists containing all kinds of content types.
+4. Implement a options to create albums or different types of playlists. To further organize your content, you would be able to create and maintain playlists containing all kinds of content types.
 
 5. Responsive movie and image delivery. The Content Player doesn't responsively resize to match the user's screen size. With responsive resizing, the content would be more readily consumable.
 
