@@ -10,7 +10,7 @@ Log in or register a new account
 Upload content by clicking 'Upload some content,' delete content by clicking on the red 'X' (available on mouse hover), and click on the silhouetted check-mark to add content to your Favorites list. Consume content by double-clicking on an item in the list. Click on 'My Favorites' and other playlist buttons to list content belonging to their respective lists.
 
 ![](http://45.55.19.205:3000/ContentCoolerPics/LibraryPictures.png)
-Click on 'Pictures' to view only picture content.
+Click on any of the content-filtering buttons to view their respective lists.
 
 ![](http://45.55.19.205:3000/ContentCoolerPics/LibraryFavorites.png)
 Click on 'My Favorites' to view only your favorite content.
