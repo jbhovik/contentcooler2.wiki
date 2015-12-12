@@ -37,13 +37,13 @@ type: The type of the content file (i. e. 'video/mp4').<br>
 isfavorite: A boolean that determines if the content file is a favorite or not.<br>
 
 Here is the item Mongoose schema:<br>
-`var itemSchema = new Schema({`
-    `user: {type: ObjectId, ref: 'users'},`
-    `video: String,`
-    `title: String,`
-    `type: String,`
-    `isfavorite: Boolean,`
-    `created: {type: Date, default: Date.now},`
+`var itemSchema = new Schema({`<br>
+    `user: {type: ObjectId, ref: 'users'},`<br>
+    `video: String,`<br>
+    `title: String,`<br>
+    `type: String,`<br>
+    `isfavorite: Boolean,`<br>
+    `created: {type: Date, default: Date.now},`<br>
 `});`
 
 The user schema consists of the following properties, with their respective meaning:<br>
