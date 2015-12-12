@@ -7,7 +7,7 @@ Content Cooler is an media repository for storing and viewing/playing all your c
 Log in or register a new account
 
 ![](http://45.55.19.205:3000/ContentCoolerPics/LibraryAll.png)
-Upload content by clicking 'Upload some content,' delete content by clicking on the red 'X'(available on mouse hover), and click on the silhouetted check-mark to add content to your Favorites list. Consume content by double-clicking on an item in the list. Click on 'My Favorites' and other playlist buttons to list content belonging to their respective lists.
+Upload content by clicking 'Upload some content,' delete content by clicking on the red 'X' (available on mouse hover), and click on the silhouetted check-mark to add content to your Favorites list. Consume content by double-clicking on an item in the list. Click on 'My Favorites' and other playlist buttons to list content belonging to their respective lists.
 
 ![](http://45.55.19.205:3000/ContentCoolerPics/LibraryPictures.png)
 Click on 'Pictures' to view only picture content.
